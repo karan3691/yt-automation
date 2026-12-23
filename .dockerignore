@@ -1,0 +1,11 @@
+.git
+.venv
+.env
+storage
+frontend/node_modules
+frontend/dist
+samples
+docs/ui-checks
+**/__pycache__
+**/*.egg-info
+client_secret*.json

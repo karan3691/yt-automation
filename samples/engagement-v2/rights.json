@@ -1,0 +1,71 @@
+[
+  {
+    "kind": "image",
+    "path": null,
+    "name": "mars-sunset-illustration.png",
+    "illustration_label": "SIMULATED VIEW",
+    "checksum": "a7ca61bfcfdf76a313b452c47e0dfede0c51bf32a04ea7f7fb556d993e27b93d",
+    "approved": true,
+    "id": 5,
+    "created": "2026-12-08T13:50:12.354938+00:00",
+    "license": "Original",
+    "source_url": "local://samples/mars-sunset-illustration",
+    "creator": "Shorts Autopilot / OpenAI ImageGen",
+    "evidence": "Original generated artwork commissioned for this sample. Shows a simulated Mars sunset.",
+    "acquisition": "generated",
+    "commercial": true,
+    "modifications": true,
+    "verified_at": "2026-12-08T13:50:12.355124+00:00",
+    "attribution": ""
+  },
+  {
+    "license": "Original",
+    "source_url": "local://project/1",
+    "evidence": "Created locally by the Shorts Autopilot diagram renderer",
+    "acquisition": "generated",
+    "creator": "Shorts Autopilot",
+    "commercial": true,
+    "modifications": true,
+    "approved": true,
+    "verified_at": "2026-12-08T13:52:39.610727+00:00",
+    "attribution": "",
+    "id": 9,
+    "checksum": "e4e03fbde0d08a524c90c913082859ad5b051c37b70ef1a234e95b3fb90e6723"
+  },
+  {
+    "license": "Original",
+    "source_url": "local://project/1",
+    "evidence": "Created locally by the Shorts Autopilot diagram renderer",
+    "acquisition": "generated",
+    "creator": "Shorts Autopilot",
+    "commercial": true,
+    "modifications": true,
+    "approved": true,
+    "verified_at": "2026-12-08T13:52:39.610727+00:00",
+    "attribution": "",
+    "id": 10,
+    "checksum": "17681db163413cc9afc72a0616f2899dc62a5a1e593991516f6f48c54ca26e01"
+  },
+  {
+    "license": "Original",
+    "source_url": "local://project/1",
+    "evidence": "Created locally by the Shorts Autopilot diagram renderer",
+    "acquisition": "generated",
+    "creator": "Shorts Autopilot",
+    "commercial": true,
+    "modifications": true,
+    "approved": true,
+    "verified_at": "2026-12-08T13:52:39.610727+00:00",
+    "attribution": "",
+    "id": 11,
+    "checksum": "d4e0995381080e490ca22970ae2c86ac1bcaf08d838d30a232d7fd3ae85fec9a"
+  },
+  {
+    "kind": "voice",
+    "provider": "kokoro",
+    "voice": "af_heart",
+    "license": "Apache-2.0",
+    "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "checksum": "4c3e665ff8c2f1480e950dcf471d927b806dfaeab9d1ef0917706b9517aa2b12"
+  }
+]

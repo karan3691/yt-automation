@@ -1,0 +1,70 @@
+1
+00:00:00,000 --> 00:00:01,520
+Mars has blue sunsets.
+
+2
+00:00:01,520 --> 00:00:03,020
+Curiosity caught that glow
+
+3
+00:00:03,020 --> 00:00:05,053
+as the Sun dropped
+toward the horizon.
+
+4
+00:00:05,067 --> 00:00:06,877
+That color comes
+from fine dust
+
+5
+00:00:06,877 --> 00:00:08,317
+hanging in the Martian air.
+
+6
+00:00:08,317 --> 00:00:10,307
+The tiny grains
+redirect different
+
+7
+00:00:10,307 --> 00:00:11,870
+colors by different amounts.
+
+8
+00:00:11,900 --> 00:00:14,380
+The blue stays concentrated
+around the Sun.
+
+9
+00:00:14,380 --> 00:00:15,760
+Reds and yellows spread
+
+10
+00:00:15,760 --> 00:00:17,160
+farther across the sky,
+
+11
+00:00:17,160 --> 00:00:18,370
+so the glow is blue
+
+12
+00:00:18,370 --> 00:00:20,103
+and the sky around
+it looks warmer.
+
+13
+00:00:20,133 --> 00:00:21,203
+It's the same Sun
+
+14
+00:00:21,203 --> 00:00:22,343
+we see from Earth.
+
+15
+00:00:22,343 --> 00:00:24,123
+Change what the light
+travels through,
+
+16
+00:00:24,123 --> 00:00:25,857
+and the whole
+sunset changes.

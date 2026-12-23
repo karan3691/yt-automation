@@ -1,0 +1,50 @@
+{
+  "contract": "contract.md",
+  "targetViewports": ["1440x900", "390x844"],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "Chrome verified the initial keyboard skip link, keyboard search and focus affordances. axe reported zero WCAG 2 A, AA and 2.1 AA rule violations on Overview."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "Overview and Video Library fit the 390px viewport without document-width overflow. The mobile menu opened and navigated to the library. Desktop and mobile long text was inspected in the captures."
+  },
+  "contentStates": {
+    "loading": {
+      "status": "pass",
+      "evidence": "The studio heading and navigation precede the API data; the loading indicator is replaced by actual project and feed records after the initial responses."
+    },
+    "empty": {
+      "status": "pass",
+      "evidence": "The disconnected Analytics page displayed a connect action and empty-state text."
+    },
+    "error": {
+      "status": "pass",
+      "evidence": "Injected a Settings API 503 in Chrome. The error and Retry control appeared. Removing the test response and activating Retry restored the live view."
+    },
+    "partial": {
+      "status": "pass",
+      "evidence": "Overview rendered current feeds, production state and the sample while YouTube performance remained unavailable."
+    },
+    "success": {
+      "status": "pass",
+      "evidence": "Opened the sample through keyboard search and played the real 1080x1920 MP4 in the editor. The live trend detail and score breakdown also opened."
+    },
+    "permission": {
+      "status": "pass",
+      "evidence": "Settings exposed the OAuth setup requirement and kept Connect YouTube disabled with the desktop client path absent."
+    }
+  },
+  "renderedEvidence": [
+    {
+      "viewport": "1440x900",
+      "artifact": "desktop.png",
+      "observation": "Chrome desktop capture shows sidebar navigation, Dry Run, actual project status, trend rows and the sample preview."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "mobile.png",
+      "observation": "Chrome mobile capture shows compact navigation, controls, single-column panels and wrapping real long topic titles."
+    }
+  ]
+}

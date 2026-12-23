@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "Format": true,
+    "Duration": true,
+    "Video decodes": true,
+    "No extended black screens": true,
+    "No extended silence": true,
+    "Audio headroom": true,
+    "Narration and picture sync": true,
+    "Caption boundaries": true,
+    "Media rights and attribution": true,
+    "Editorial verification": true,
+    "Original narration": true,
+    "Unique file": true,
+    "Unique topic": true
+  },
+  "engagement_review": {
+    "hook": "Mars has blue sunsets.",
+    "hook_finish": 1.52,
+    "first_cut": 5.07,
+    "headline": "BLUE SUNSET ON MARS",
+    "warnings": []
+  },
+  "score": 100,
+  "passed": true,
+  "warnings": [],
+  "failures": [],
+  "fixes": []
+}

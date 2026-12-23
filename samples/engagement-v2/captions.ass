@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,58,&H00FFFFFF,&H0000DAFF,&H00110F0D,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,115,160,365,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.52,Default,,0,0,0,,Mars has blue {\c&H00DAFF&}sunsets.
+Dialogue: 0,0:00:01.52,0:00:03.02,Default,,0,0,0,,Curiosity caught that glow
+Dialogue: 0,0:00:03.02,0:00:05.05,Default,,0,0,0,,as the Sun dropped\Ntoward the horizon.
+Dialogue: 0,0:00:05.07,0:00:06.88,Default,,0,0,0,,That color comes\Nfrom fine {\c&H00DAFF&}dust
+Dialogue: 0,0:00:06.88,0:00:08.32,Default,,0,0,0,,hanging in the Martian air.
+Dialogue: 0,0:00:08.32,0:00:10.31,Default,,0,0,0,,The tiny grains\Nredirect different
+Dialogue: 0,0:00:10.31,0:00:11.87,Default,,0,0,0,,colors by different {\c&H00DAFF&}amounts.
+Dialogue: 0,0:00:11.90,0:00:14.38,Default,,0,0,0,,The blue stays concentrated\Naround the Sun.
+Dialogue: 0,0:00:14.38,0:00:15.76,Default,,0,0,0,,Reds and yellows spread
+Dialogue: 0,0:00:15.76,0:00:17.16,Default,,0,0,0,,farther across the {\c&H00DAFF&}sky,
+Dialogue: 0,0:00:17.16,0:00:18.37,Default,,0,0,0,,so the glow is blue
+Dialogue: 0,0:00:18.37,0:00:20.10,Default,,0,0,0,,and the sky around\Nit looks warmer.
+Dialogue: 0,0:00:20.13,0:00:21.20,Default,,0,0,0,,It's the same {\c&H00DAFF&}Sun
+Dialogue: 0,0:00:21.20,0:00:22.34,Default,,0,0,0,,we see from Earth.
+Dialogue: 0,0:00:22.34,0:00:24.12,Default,,0,0,0,,Change what the light\Ntravels through,
+Dialogue: 0,0:00:24.12,0:00:25.86,Default,,0,0,0,,and the whole\Nsunset {\c&H00DAFF&}changes.

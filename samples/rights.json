@@ -1,0 +1,66 @@
+[
+  {
+    "license": "Original",
+    "source_url": "local://project/1",
+    "evidence": "Created locally by the Shorts Autopilot diagram renderer",
+    "acquisition": "generated",
+    "creator": "Shorts Autopilot",
+    "commercial": true,
+    "modifications": true,
+    "approved": true,
+    "verified_at": "2026-12-08T12:57:27.765063+00:00",
+    "attribution": "",
+    "id": 1,
+    "checksum": "775a79ae91819f494d8b804aa74f61e91b7b308d7af257a152fdbdca09646419"
+  },
+  {
+    "license": "Original",
+    "source_url": "local://project/1",
+    "evidence": "Created locally by the Shorts Autopilot diagram renderer",
+    "acquisition": "generated",
+    "creator": "Shorts Autopilot",
+    "commercial": true,
+    "modifications": true,
+    "approved": true,
+    "verified_at": "2026-12-08T12:57:27.765063+00:00",
+    "attribution": "",
+    "id": 2,
+    "checksum": "3887440b41036fbf65da2199fd30ef3a0c886096e72cd2506d7eecec5bad25a2"
+  },
+  {
+    "license": "Original",
+    "source_url": "local://project/1",
+    "evidence": "Created locally by the Shorts Autopilot diagram renderer",
+    "acquisition": "generated",
+    "creator": "Shorts Autopilot",
+    "commercial": true,
+    "modifications": true,
+    "approved": true,
+    "verified_at": "2026-12-08T12:57:27.765063+00:00",
+    "attribution": "",
+    "id": 3,
+    "checksum": "96643608930004b4761a64d1befd10d8a5f21d08d330d07a79deaee119ee85d2"
+  },
+  {
+    "license": "Original",
+    "source_url": "local://project/1",
+    "evidence": "Created locally by the Shorts Autopilot diagram renderer",
+    "acquisition": "generated",
+    "creator": "Shorts Autopilot",
+    "commercial": true,
+    "modifications": true,
+    "approved": true,
+    "verified_at": "2026-12-08T12:57:27.765063+00:00",
+    "attribution": "",
+    "id": 4,
+    "checksum": "cc788240829ada69255ed936daa82049fb622f566b09241ee92cbae7ba71eb88"
+  },
+  {
+    "kind": "voice",
+    "provider": "kokoro",
+    "voice": "af_heart",
+    "license": "Apache-2.0",
+    "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "checksum": "d58d9e11c97797d75a19bbdcfd7db3c4a241cc956e8e38a92bf17943d7039e9b"
+  }
+]
